@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(npx wdio:*)",
+      "Bash(chmod:*)",
+      "Bash(npm uninstall:*)",
+      "Bash(npm run clean:reports:*)",
+      "Bash(npm run test:web:spec:*)",
+      "Bash(npm run test:mobile:spec:*)",
+      "Bash(adb:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
